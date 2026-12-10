@@ -1,0 +1,23 @@
+#contraseña correcta y numero maximo de intentos
+clave = "python2026"
+maximo = 3
+intentos = 0
+acertado = False
+
+#pedimos la contraseña mientras no acierte y queden intentos
+while intentos < maximo and not acertado:
+    contrasena = input("Contraseña: ")
+    intentos = intentos + 1
+
+    if contrasena == clave:
+        acertado = True
+    elif intentos < maximo:
+        print("Contraseña incorrecta. Te quedan ", intentos , "intentos.")
+    else:
+        print("Contraseña incorrecta.")
+
+#mostramos el resultado
+if acertado:
+    print("Acceso concedido en ", intentos ,"intentos.")
+else:
+    print("Cuenta bloqueada.")
